@@ -8,10 +8,10 @@
 
 <p align="center">
   <a href="https://senshimartialarts.in"><b>senshimartialarts.in</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/PreethamYT/sync-ide"><b>sync-ide</b></a> &nbsp;·&nbsp;
+  <a href="https://sync-ide.duckdns.org/"><b>sync-ide</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/PreethamYT/harvest-savior"><b>harvest-savior</b></a> &nbsp;·&nbsp;
   <a href="https://folkkondapur.netlify.app"><b>folk-kondapur</b></a>
   <br/><br/>
   <a href="https://linkedin.com/in/preethamrao06">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="YOUR_YT_LINK">YouTube</a>
+  <a href="https://www.youtube.com/@PreethamRao.06">YouTube</a>
 </p>
