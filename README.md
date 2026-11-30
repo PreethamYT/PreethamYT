@@ -13,8 +13,6 @@
   <a href="https://github.com/PreethamYT/harvest-savior"><img src="./assets/btn-harvest-savior.svg" height="40" alt="harvest-savior" /></a>
 </p>
 
-<br/>
-
 <p align="center">
   <a href="https://linkedin.com/in/preethamrao06"><img src="./assets/btn-linkedin.svg" height="52" alt="Connect with me on LinkedIn" /></a>
 </p>
