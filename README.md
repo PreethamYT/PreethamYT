@@ -3,15 +3,19 @@
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="whoami: Preetham Rao, CS @ GRIET. Shipped: SENSHI Martial Arts site, sync-ide, harvest-savior. Stack: Astro, React, Node.js, Docker, Cloudflare, Python." />
+  <img src="./assets/terminal.svg" width="100%" alt="whoami: Preetham Rao, CS @ GRIET. Shipped: SENSHI Martial Arts site, sync-ide, harvest-savior, FOLK Kondapur site. Stack: Astro, React, Node.js, Docker, Cloudflare, Python." />
 </p>
 
 <p align="center">
-  <a href="https://senshimartialarts.in"><b>senshimartialarts.in</b></a> &nbsp;·&nbsp;
-  <a href="https://sync-ide.duckdns.org/"><b>sync-ide</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/PreethamYT/harvest-savior"><b>harvest-savior</b></a> &nbsp;·&nbsp;
-  <a href="https://folkkondapur.netlify.app"><b>folk-kondapur</b></a>
-  <br/><br/>
-  <a href="https://linkedin.com/in/preethamrao06">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://www.youtube.com/@PreethamRao.06">YouTube</a>
+  <a href="https://senshimartialarts.in"><img src="./assets/btn-senshi.svg" height="40" alt="senshimartialarts.in" /></a>
+  <a href="https://folkkondapur.netlify.app"><img src="./assets/btn-folk.svg" height="40" alt="folk-kondapur" /></a>
+  <a href="https://github.com/PreethamYT/sync-ide"><img src="./assets/btn-sync-ide.svg" height="40" alt="sync-ide" /></a>
+  <a href="https://github.com/PreethamYT/harvest-savior"><img src="./assets/btn-harvest-savior.svg" height="40" alt="harvest-savior" /></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <a href="https://linkedin.com/in/preethamrao06"><img src="./assets/btn-linkedin.svg" height="52" alt="Connect with me on LinkedIn" /></a>
+  <a href="YOUR_YT_LINK"><img src="./assets/btn-youtube.svg" height="52" alt="YouTube" /></a>
 </p>
