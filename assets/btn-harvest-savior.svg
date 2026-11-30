@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="175" height="40" viewBox="0 0 175 40" role="img" aria-label="harvest-savior">
+  <rect x="0.5" y="0.5" width="174" height="39" rx="19.5" fill="#0b0b0d" stroke="#ffffff" stroke-opacity="0.12"/>
+  <g transform="translate(16 11.0)"><g fill="none" stroke="#6b9bfa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 5 2 9l4 4M12 5l4 4-4 4M10.5 3.5l-3 11"/></g></g>
+  <text x="44" y="25.0" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="600" fill="#e4e4e7">harvest-savior</text>
+</svg>
