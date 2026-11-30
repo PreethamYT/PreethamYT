@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="125" height="40" viewBox="0 0 125 40" role="img" aria-label="sync-ide">
+  <rect x="0.5" y="0.5" width="124" height="39" rx="19.5" fill="#0b0b0d" stroke="#ffffff" stroke-opacity="0.12"/>
+  <g transform="translate(16 11.0)"><g fill="none" stroke="#4ade80" stroke-width="1.6"><circle cx="9" cy="9" r="7.5"/><ellipse cx="9" cy="9" rx="3.2" ry="7.5"/><path d="M1.5 9h15M3 5h12M3 13h12"/></g></g>
+  <text x="44" y="25.0" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="600" fill="#e4e4e7">sync-ide</text>
+</svg>
