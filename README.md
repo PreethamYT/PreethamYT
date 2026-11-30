@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://senshimartialarts.in"><img src="./assets/btn-senshi.svg" height="40" alt="senshimartialarts.in" /></a>
   <a href="https://folkkondapur.netlify.app"><img src="./assets/btn-folk.svg" height="40" alt="folk-kondapur" /></a>
-  <a href="https://sync-ide.duckdns.org/"><img src="./assets/btn-sync-ide.svg" height="40" alt="sync-ide" /></a>
+  <a href="https://sync-ide.duckdns.org"><img src="./assets/btn-sync-ide.svg" height="40" alt="sync-ide" /></a>
   <a href="https://github.com/PreethamYT/harvest-savior"><img src="./assets/btn-harvest-savior.svg" height="40" alt="harvest-savior" /></a>
 </p>
 
@@ -17,5 +17,4 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/preethamrao06"><img src="./assets/btn-linkedin.svg" height="52" alt="Connect with me on LinkedIn" /></a>
-  <a href="https://www.youtube.com/@PreethamRao.06"><img src="./assets/btn-youtube.svg" height="52" alt="YouTube" /></a>
 </p>
